@@ -363,42 +363,41 @@ add_action( 'init', function(){
             max-width:var(--wp--style--global--wide-size);
             margin:0 auto;
             padding:0 !important;
-
-        & .wp-block-latest-posts__featured-image a:empty {
-            display:none;
-        }
-        & img {
-            border-radius:8px;
-        }
-        & a img {
-            cursor:pointer;
-            border:2px solid #0000;
-            transition:all 0.3s ease;
-        }
-        & a img:hover {
-            border-color:var(--wp--preset--color--primary);
-            scale:1.05; 
-        }
-        & time {
-            color:#666;
-        }
-        & .wp-block-latest-posts__post-title {
-            display:block;
-            line-height:1.2;
-            height:2.5em;
-            font-weight:600;
-            overflow-y:hidden;
-            text-decoration:none !important;
-            &:hover {
-                text-decoration:underline !important;
-                text-decoration-color:var(--wp--preset--color--primary) !important;
-                color:var(--wp--preset--color--primary) !important;
+            & .wp-block-latest-posts__featured-image a:empty {
+                display:none;
             }
-        }
-        & .wp-block-latest-posts__post-excerpt {
-            font-size:1rem;
-            text-wrap:pretty;
-        }
+            & img {
+                border-radius:8px;
+            }
+            & a img {
+                cursor:pointer;
+                border:2px solid #0000;
+                transition:all 0.3s ease;
+            }
+            & a img:hover {
+                border-color:var(--wp--preset--color--primary);
+                scale:1.05; 
+            }
+            & time {
+                color:#666;
+            }
+            & .wp-block-latest-posts__post-title {
+                display:block;
+                line-height:1.2;
+                height:2.5em;
+                font-weight:600;
+                overflow-y:hidden;
+                text-decoration:none !important;
+                &:hover {
+                    text-decoration:underline !important;
+                    text-decoration-color:var(--wp--preset--color--primary) !important;
+                    color:var(--wp--preset--color--primary) !important;
+                }
+            }
+            & .wp-block-latest-posts__post-excerpt {
+                font-size:1rem;
+                text-wrap:pretty;
+            }
         }'
     ]);
     // Media & Text Block: Image full width style
@@ -412,17 +411,17 @@ add_action( 'init', function(){
             display:flex !important;
             align-items:center;
             justify-content:center;
-        }
-        .is-style-media-text-full figure {
-            width:100%;
-        }
-        .is-style-media-text-full div {
-            position:absolute;
-            text-align:center;
-        }
-        .is-style-media-text-full p {
-            border-radius:12px;
-            text-wrap:pretty;
+            & figure {
+                width:100%;
+            }
+            & div {
+                position:absolute;
+                text-align:center;
+            }
+            & p {
+                border-radius:12px;
+                text-wrap:pretty;
+            }
         }'
     ]);
     // Media & Text Block: Text overlap style
@@ -431,23 +430,23 @@ add_action( 'init', function(){
         'label' => __( 'Overlap', 'm20t1' ),
         'inline_style' => '.is-style-media-text-overlap {
             translate:-20px 0;
-        }
-        .is-style-media-text-overlap figure {
-            margin-right:130px;
-        }
-        .is-style-media-text-overlap figure img {
-            border-radius:14px;
-        }
-        .is-style-media-text-overlap div {
-            background-color:#eee3;
-            backdrop-filter:blur(5px);
-            border:1px solid #ddd7;
-            border-radius:14px;
-            height:92%;
-            translate:-40px 0;
-        }
-        .is-style-media-text-overlap.has-media-on-the-right div {
-            translate:40px 0;
+            & figure {
+                margin-right:130px;
+            }
+            & figure img {
+                border-radius:14px;
+            }
+            & div {
+                background-color:#eee3;
+                backdrop-filter:blur(5px);
+                border:1px solid #ddd7;
+                border-radius:14px;
+                height:92%;
+                translate:-40px 0;
+            }
+            &.has-media-on-the-right div {
+                translate:40px 0;
+            }
         }'
     ]);
 });

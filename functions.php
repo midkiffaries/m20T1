@@ -343,80 +343,17 @@ add_action( 'init', function(){
     // Gallery: Theme style
     register_block_style( 'core/gallery', [
         'name'  => 'gallery-1',
-        'label' => __( 'Heavy Border', 'm20t1' ),
-        'inline_style' => '.is-style-gallery-1 .wp-block-image {
-            margin-bottom:1em !important;
-        }
-        .is-style-gallery-1 .wp-block-image img {
-            border:4px solid var(--wp--preset--color--primary-dark);
-        }
-        .is-style-gallery-1 .wp-block-image a[href] img:hover {
-            border:4px solid var(--wp--preset--color--primary);
-            box-shadow:5px 5px 0 0 #888;
-        }
-        .is-style-gallery-1 .wp-block-image a[href] img:active {
-            box-shadow:none;
-        }
-        .is-style-gallery-1 figure.wp-block-image:has(figcaption)::before {
-            height:0 !important;
-        }
-        .is-style-gallery-1 figure figcaption {
-            color:#666 !important;
-            font-size:0.8rem !important;
-            font-weight:500 !important;
-            margin-bottom:-1.5rem !important;
-            background:none !important;
-            text-shadow:none !important;
-        }'
+        'label' => __( 'Heavy Border', 'm20t1' )
     ]);
     // Gallery: Drop Shadow style
     register_block_style( 'core/gallery', [
         'name'  => 'gallery-2',
-        'label' => __( 'Drop Shadow', 'm20t1' ),
-        'inline_style' => '.is-style-gallery-2 .wp-block-image {
-            margin-bottom:1em !important;
-        }
-        .is-style-gallery-2 .wp-block-image img {
-            box-shadow:0 3px 8px -2px #000c;
-            border-radius:3px;
-            &:hover {
-                box-shadow:0 8px 20px -1px #0008;
-                scale:1.05 1.05 !important; 
-            }
-            &:active {
-                box-shadow:0 3px 6px -2px #0007;
-            }
-        }
-        .is-style-gallery-2 .wp-block-image::before {
-            height:0 !important;
-        }
-        .is-style-gallery-2 figure figcaption {
-            color:#666 !important;
-            font-size:0.8rem !important;
-            font-weight:500 !important;
-            margin-bottom:-1.5rem !important;
-            background:none !important;
-            text-shadow:none !important;
-        }'
+        'label' => __( 'Drop Shadow', 'm20t1' )
     ]);
     // Gallery: No border style
     register_block_style( 'core/gallery', [
         'name'  => 'gallery-3',
-        'label' => __( 'No Border', 'm20t1' ),
-        'inline_style' => '.is-style-gallery-3 .wp-block-image {
-            margin-bottom:1.2em !important;
-        }
-        .is-style-gallery-3 figure.wp-block-image:has(figcaption)::before {
-            height:0 !important;
-        }
-        .is-style-gallery-3 figure figcaption {
-            color:#666 !important;
-            font-size:0.8rem !important;
-            font-weight:500 !important;
-            margin-bottom:-1.5rem !important;
-            background:none !important;
-            text-shadow:none !important;
-        }'
+        'label' => __( 'No Border', 'm20t1' )
     ]);
     // Latest Posts: Theme style
     register_block_style( 'core/latest-posts', [

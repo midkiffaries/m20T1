@@ -974,6 +974,7 @@
 				},
 				"variations": {
 					"gallery-1": {
+						"css": "& figure {margin-bottom:1em !important} & figure img {border:4px solid var(--wp--preset--color--primary-dark)} & figure img:hover {border-color:var(--wp--preset--color--primary);box-shadow:5px 5px 0 0 #888} & figure a[href] img:active {box-shadow:none;}& figure.wp-block-image:has(figcaption)::before {height:0 !important} & figure figcaption {color:#666 !important;font-size:0.8rem !important;font-weight:500 !important;margin-bottom:-1.5rem !important;background:none !important;text-shadow:none !important}",
 						"spacing": {
 							"margin": {
 								"bottom": "1.5em"
@@ -981,6 +982,7 @@
 						}
 					},
 					"gallery-2": {
+						"css": "& figure {margin-bottom:1em !important;} & figure img {box-shadow:0 3px 8px -2px #000c;border-radius:3px} & figure img:hover {box-shadow:0 8px 20px -1px #0008;scale:1.05 1.05 !important} & figure img:active {box-shadow:0 3px 6px -2px #0007} & figure figcaption {color:#666 !important;font-size:0.8rem !important;font-weight:500 !important;margin-bottom:-1.5rem !important;background:none !important;text-shadow:none !important}",
 						"spacing": {
 							"margin": {
 								"bottom": "1.5em"
@@ -988,6 +990,7 @@
 						}
 					},
 					"gallery-3": {
+						"css": "& figure {margin-bottom:1.2em !important} & figure:has(figcaption)::before {height:0 !important} & figure figcaption {color:#666 !important;font-size:0.8rem !important;font-weight:500 !important;margin-bottom:-1.5rem !important;background:none !important;text-shadow:none !important}",
 						"spacing": {
 							"margin": {
 								"bottom": "1.5em"

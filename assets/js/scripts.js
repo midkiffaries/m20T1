@@ -14,51 +14,46 @@ const siteUri = Object.freeze(document.getElementById('SiteURI').getAttribute('h
     document.documentElement.style.setProperty('--primary-color-translucent', primaryColor + 'aa');
 })();
 
-// Improve the behavior of input types
+ // Improve the behavior of input types
 (() => {
-    const inputNum = document.getElementsByTagName("input"), l = inputNum.length;
-	
-    for (let i = 0; i < l; i++) {
-        let inputAttrib = inputNum[i].getAttribute("type");
-        
-        // Custom charset for input[type="number"] and input[type="tel"]        
-        if (inputAttrib === "number" || inputAttrib === "tel") {
-            // Accept only numbers and relative chars
-            inputNum[i].onkeypress = () => event.charCode >= 40 && event.charCode <= 57;
-        }
-        // Custom charset for input[type="email"] and input[type="url"]
-        if (inputAttrib === "email" || inputAttrib === "url") {
-            // Accept everything but spaces
-            inputNum[i].onkeypress = () => event.charCode >= 33 && event.charCode <= 122;
-        }
-        // Change the value of the output[for] element based on the range element
-        if (inputAttrib === "range") {
-            inputNum[i].oninput = function() {
-                let out = this.nextElementSibling;
-                if (out.getElementsByTagName("output") && out.getAttribute("for") == this.getAttribute("id")) {
-                    out.value = this.value;          
+    const inputs = document.querySelectorAll("input");
+
+    for (const input of inputs) {
+        const inputType = input.type;
+
+        // Custom character handling for number and telephone inputs
+        if (inputType === "number" || inputType === "tel") {
+            input.addEventListener("keydown", (event) => {
+                if (event.key.length === 1 && !/[0-9]/.test(event.key)) {
+                    event.preventDefault();
                 }
-            }
+            });
         }
-        // Enforce a "maxlength" on all input elements
-        inputNum[i].onkeyup = function() {
-            if (this.value.length > this.maxLength && this.maxLength > 0) {
-                this.value = this.value.slice(0,this.maxLength);
-            }
+        // Custom character handling for email and URL inputs
+        if (inputType === "email" || inputType === "url") {
+            input.addEventListener("keydown", (event) => {
+                if (event.key === " ") {
+                    event.preventDefault();
+                }
+            });
         }
+        // Enforce maxlength on supported input elements
+        input.addEventListener("input", () => {
+            if (input.maxLength > 0 && input.value.length > input.maxLength) {
+                input.value = input.value.slice(0, input.maxLength);
+            }
+        });
     }
 })();
 
 // Keyboard on Keyup Events
-document.addEventListener("keyup", (e) => {
-	e = e || window.event;
-    if (e.keyCode === 27) { // Esc Key
-        closeModals('dialog-html');
+document.addEventListener("keyup", (event) => {
+    if (event.key === "Escape") {
+        closeModals("dialog-html");
+    } else if (event.key === "Enter") {
+        closeModals("dialog-alert");
     }
-    if (e.keyCode === 13) { // Enter Key
-        closeModals('dialog-alert');
-    }
-},false);
+});
 
 // Dark mode button switch
 (() => {

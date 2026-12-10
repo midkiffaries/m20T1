@@ -207,11 +207,6 @@ add_action( 'init', function(){
         'label' => __( 'Stripes', 'm20t1' ),
         'inline_style' => '.is-style-header-stripes::after,.is-style-header-stripes::before{background-image:url("data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 18 33\"><path d=\"M8 0h10L9 33H0Z\" fill=\"%2366666655\"/></svg>");height:1em;margin:0 6px}'
     ]);
-    // Heading: Text Fill
-    register_block_style( 'core/heading', [
-        'name'  => 'header-text-fill',
-        'label' => __( 'Text-Fill', 'm20t1' )
-    ]);
     // Quote: Basic style
     register_block_style( 'core/quote', [
         'name'  => 'plain',

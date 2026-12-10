@@ -686,9 +686,6 @@
 					"lineHeight": "1"
 				},
 				"variations": {
-					"header-text-fill": {
-						"css": "padding:0 !important;-webkit-background-clip:text !important;background-clip:text !important;-webkit-text-fill-color:transparent;line-height:1.1"
-					},
 					"header-ribbon": {
 						"css": "--s:1.8em;--d:0.8em;--c:0.8em;padding:0 calc(var(--s) + .5em) var(--d);line-height:1.8;background:conic-gradient(at left var(--s) bottom var(--d),#0000 25%,#0008 0 37.5%,#0004 0) 0 /50% 100% no-repeat,conic-gradient(at right var(--s) bottom var(--d),#0004 62.5%,#0008 0 75%,#0000 0) 100%/50% 100% no-repeat;clip-path:polygon(0 var(--d),var(--s) var(--d),var(--s) 0,calc(100% - var(--s)) 0,calc(100% - var(--s)) var(--d),100% var(--d),calc(100% - var(--c)) calc(50% + var(--d)/2),100% 100%,calc(100% - var(--s) - var(--d)) 100%,calc(100% - var(--s) - var(--d)) calc(100% - var(--d)),calc(var(--s) + var(--d)) calc(100% - var(--d)),calc(var(--s) + var(--d)) 100%,0 100%,var(--c) calc(50% + var(--d)/2));background-color:var(--wp--preset--color--primary);width:fit-content;"
 					},

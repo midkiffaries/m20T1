@@ -354,95 +354,19 @@ add_action( 'init', function(){
     register_block_style( 'core/latest-posts', [
         'name'  => 'posts-theme',
         'label' => __( 'Theme', 'm20t1' ),
-        'inline_style' => '.is-style-posts-theme {
-            max-width:var(--wp--style--global--wide-size);
-            margin:0 auto;
-            padding:0 !important;
-            & .wp-block-latest-posts__featured-image a:empty {
-                display:none;
-            }
-            & img {
-                border-radius:8px;
-            }
-            & a img {
-                cursor:pointer;
-                border:2px solid #0000;
-                transition:all 0.3s ease;
-            }
-            & a img:hover {
-                border-color:var(--wp--preset--color--primary);
-                scale:1.05; 
-            }
-            & time {
-                color:#666;
-            }
-            & .wp-block-latest-posts__post-title {
-                display:block;
-                line-height:1.2;
-                height:2.5em;
-                font-weight:600;
-                overflow-y:hidden;
-                text-decoration:none !important;
-                &:hover {
-                    text-decoration:underline !important;
-                    text-decoration-color:var(--wp--preset--color--primary) !important;
-                    color:var(--wp--preset--color--primary) !important;
-                }
-            }
-            & .wp-block-latest-posts__post-excerpt {
-                font-size:1rem;
-                text-wrap:pretty;
-            }
-        }'
+        'inline_style' => '.is-style-posts-theme{max-width:var(--wp--style--global--wide-size);margin:0 auto;padding:0!important;& .wp-block-latest-posts__featured-image a:empty{display:none}& img{border-radius:8px}& a img{cursor:pointer;border:2px solid #0000;transition:all 0.3s ease}& a img:hover{border-color:var(--wp--preset--color--primary);scale:1.05}& time{color:#666}& .wp-block-latest-posts__post-title{display:block;line-height:1.2;height:2.5em;font-weight:600;overflow-y:hidden;text-decoration:none!important;&:hover{text-decoration:underline!important;text-decoration-color:var(--wp--preset--color--primary)!important;color:var(--wp--preset--color--primary)!important}}& .wp-block-latest-posts__post-excerpt{font-size:1rem;text-wrap:pretty}}'
     ]);
     // Media & Text Block: Image full width style
     register_block_style( 'core/media-text', [
         'name'  => 'media-text-full',
         'label' => __( 'Full Image', 'm20t1' ),
-        'inline_style' => '.is-style-media-text-full {
-            position:relative;
-            max-height:24em;
-            overflow:hidden;
-            display:flex !important;
-            align-items:center;
-            justify-content:center;
-            & figure {
-                width:100%;
-            }
-            & div {
-                position:absolute;
-                text-align:center;
-            }
-            & p {
-                border-radius:12px;
-                text-wrap:pretty;
-            }
-        }'
+        'inline_style' => '.is-style-media-text-full{position:relative;max-height:24em;overflow:hidden;display:flex!important;align-items:center;justify-content:center;& figure{width:100%}& div{position:absolute;text-align:center}& p{border-radius:12px;text-wrap:pretty}}'
     ]);
     // Media & Text Block: Text overlap style
     register_block_style( 'core/media-text', [
         'name'  => 'media-text-overlap',
         'label' => __( 'Overlap', 'm20t1' ),
-        'inline_style' => '.is-style-media-text-overlap {
-            translate:-20px 0;
-            & figure {
-                margin-right:130px;
-            }
-            & figure img {
-                border-radius:14px;
-            }
-            & div {
-                background-color:#eee3;
-                backdrop-filter:blur(5px);
-                border:1px solid #ddd7;
-                border-radius:14px;
-                height:92%;
-                translate:-40px 0;
-            }
-            &.has-media-on-the-right div {
-                translate:40px 0;
-            }
-        }'
+        'inline_style' => '.is-style-media-text-overlap{translate:-20px 0;& figure{margin-right:130px}& figure img{border-radius:14px}& div{background-color:#eee3;backdrop-filter:blur(5px);border:1px solid #ddd7;border-radius:14px;height:92%;translate:-40px 0}&.has-media-on-the-right div{translate:40px 0}}'
     ]);
 });
 

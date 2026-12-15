@@ -110,7 +110,7 @@ document.addEventListener("keyup", (event) => {
 
         image.src = `https://img.youtube.com/vi/${youtube[i].dataset.embed}/sddefault.jpg`; // sddefault | hqdefault | maxresdefault
         image.alt = "Load YouTube video";
-        image.decoding = "defer";
+        image.decoding = "async";
         image.loading = "lazy";
         image.addEventListener("load", function(){youtube[i].appendChild(image)}(i));
 
@@ -507,7 +507,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const fadeElements = document.querySelectorAll(".fade-in");
     const observerOptions = {
         root: null,
-        rootMargin: "0px 0px -50px 0px",
+        rootMargin: "0 0 -50px 0",
         threshold: 0.15
     };
     const observer = new IntersectionObserver((entries, observer) => {

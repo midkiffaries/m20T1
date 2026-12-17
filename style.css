@@ -385,11 +385,12 @@ label {
 		padding: 0.2rem 0;
 		scrollbar-color: #888d #0000;
 		overscroll-behavior-y: contain;
-		border: 0.9px solid #fff7;
-		border-top: 1.5px solid #fffb;
-		background-color: #f9f9f9d0;
+		border: 0.9px solid #fff6;
+		border-top: 2px solid #fffe;
+		border-bottom: 2px solid #fff;
+		background-color: #f6f6f6cc;
 		backdrop-filter: blur(clamp(4px,0.125em,6px)) saturate(80%);
-		box-shadow: 0 0 4px 0 #1115 inset, 0 2px 16px 0 #0005, 0 2px 4px -1px #0009, 0 0 0 1px #0003;
+		box-shadow: 0 0 3px 0 #1111 inset, 0 2px 17px 0 #0004, 0 2px 4px -1px #0004, 0 0 0 1px #0002;
 		min-block-size: calc-size(fit-content, min(size, 10em));
 		max-block-size: calc-size(stretch, min(size, 30em));
 		margin-block-end: 1em;

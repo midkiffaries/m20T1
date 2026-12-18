@@ -325,7 +325,6 @@
 							"src": [
 								"file:./assets/fonts/montserrat/Montserrat-VariableFont_wght.woff2"
 							],
-							"fontWeight": "100 200 300 400 500 600 700 800 900",
 							"fontStyle": "normal",
 							"fontDisplay": "swap",
 							"fontFamily": "Montserrat"
@@ -341,7 +340,6 @@
 							"src": [
 								"file:./assets/fonts/lora/Lora-VariableFont_wght.woff2"
 							],
-							"fontWeight": "400 500 600 700",
 							"fontStyle": "normal",
 							"fontDisplay": "swap",
 							"fontFamily": "Lora"
@@ -357,7 +355,6 @@
 							"src": [
 								"file:./assets/fonts/courier/CourierPrime-Regular.woff2"
 							],
-							"fontWeight": "400",
 							"fontStyle": "normal",
 							"fontDisplay": "swap",
 							"fontFamily": "CourierPrime"

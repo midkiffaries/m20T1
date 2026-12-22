@@ -8,9 +8,9 @@
 
 <style>
 :root{
-    --cyan:#00ffff;
+    --cyan:#0ff;
     --magenta:#ff0080;
-    --green:#00ff88;
+    --green:#0f8;
 }
 
 body{

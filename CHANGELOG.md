@@ -1,6 +1,10 @@
 # Changes to m20T1 WordPress Theme
 
-## 2.2 Live (December XX, 2026)
+## 2.3 Live (XXXXX XX, 2027)
+
+* Fixes to the image lightbox component.
+
+## 2.2 Live (December 25, 2026)
 
 * Support for WordPress 7.2.
 * Corner bracket button style.

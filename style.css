@@ -1733,7 +1733,7 @@ Figures, Lightbox, and Images
 
 .wp-lightbox-overlay .scrim {
 	background-color: #333e !important;
-	backdrop-filter: blur(7px);
+	backdrop-filter: blur(5px) saturate(30%);
 }
 
 .wp-lightbox-close-button,
@@ -1747,13 +1747,12 @@ Figures, Lightbox, and Images
 	}
 }
 
-.wp-lightbox-overlay img {
+.wp-lightbox-overlay .lightbox-image-container {
 	box-shadow: none !important;
 	border: 1px solid #fff !important;
 	background-color:#fffc !important;
 }
 
-.wp-lightbox-overlay .lightbox-image-container,
 .wp-lightbox-overlay .lightbox-image-container img {
 	overflow: visible !important;
 	width: auto !important;
@@ -1762,6 +1761,7 @@ Figures, Lightbox, and Images
 	height: auto !important;
 	min-height: calc(var(--wp--lightbox-image-height) - 10em) !important;
 	max-height: 95vh !important;
+	transition: width 0.3s ease-in-out;
 }
 
 .wp-lightbox-overlay .lightbox-image-container:nth-of-type(1) {

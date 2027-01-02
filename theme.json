@@ -622,6 +622,7 @@
 				}
 			},
 			"link": {
+				"css": "transition:all 0.2s ease;transition-behavior:allow-discrete",
 				":link": {
 					"color": {
 						"text": "inherit"
@@ -633,6 +634,11 @@
 				":hover": {
 					"typography": {
 						"textDecoration": "none"
+					}
+				},
+				":active": {
+					"typography": {
+						"textDecoration": "underline"
 					}
 				}
 			}
